@@ -17,7 +17,8 @@
     <li><b>What it reads:</b> events from your Google Calendar (calendar.events.readonly) and the
     names and birthdays of your Google contacts (contacts.readonly).</li>
     <li><b>What it writes:</b> when you add an event in the widget, it creates that event in your own
-    Google Calendar (calendar.events.owned). It never changes or deletes existing events, and never
+    Google Calendar (calendar.events.owned); if you add invitees, Google emails them the invitation.
+    It never changes or deletes existing events, and never
     changes your contacts.</li>
     <li><b>How it is used:</b> only to show your events and birthdays in the widget on your screen,
     and to save the events you add.</li>
@@ -29,7 +30,8 @@
 
   <h2>Work calendar</h2>
   <p>Work events are read from the Outlook app on the same PC, kept in memory only and never sent anywhere.
-  Work events you add in the widget are saved into Outlook, which syncs them like any event made there.</p>
+  Work events you add in the widget are saved into Outlook, which syncs them like any event made there
+  (and, if you add invitees, sends them the meeting request).</p>
 
   <h2>Removing access</h2>
   <p>Remove the app's access at any time at
